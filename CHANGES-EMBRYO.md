@@ -6,3 +6,4 @@ Forked from e65a922 (commit e65a922) on 2026-11-16. All changes are on the `embr
 |---|---|---|
 | 2026-11-16 | EMBRYO.md, LEGAL.md, CHANGES-EMBRYO.md (new) | Fork notes, legal notes and this list. No original file changed yet. |
 | 2026-11-16 | README.md | Embryo name at the top; the original README follows unchanged |
+| 2026-11-17 | src/openscad_gui.cc | our program name in window titles (display name only) |
