@@ -212,7 +212,7 @@ int gui(std::vector<std::string>& inputFiles, const std::filesystem::path& origi
   QCoreApplication::setOrganizationDomain("openscad.org");
   QCoreApplication::setApplicationName("OpenSCAD");
   QCoreApplication::setApplicationVersion(QString::fromStdString(std::string(openscad_versionnumber)));
-  QGuiApplication::setApplicationDisplayName("OpenSCAD");
+  QGuiApplication::setApplicationDisplayName("Embryo Code CAD");  // Embryo-Zero 2026-11-17 (based on OpenSCAD)
   QGuiApplication::setDesktopFileName(DESKTOP_FILENAME);
 #if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
   QCoreApplication::setAttribute(Qt::AA_UseHighDpiPixmaps);
